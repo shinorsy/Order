@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yemi International Business (YEMIB): Medical Study Books</title>
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Yemi International Business (YEMIB)">
+<meta property="og:title" content="Yemi International Business (YEMIB)">
+<meta property="og:description" content="Medical Study Books: Student Order Form. If it doesn't open, use a Chrome Incognito tab.">
+<meta property="og:url" content="https://shinorsy.github.io/order/">
+<meta property="og:image" content="https://shinorsy.github.io/order/preview.jpg">
+<style>body{font:18px Cambria,Caladea,Georgia,serif;text-align:center;padding:24px;background:#fff;color:#000}
+img{width:100%;max-width:600px}a{display:inline-block;background:#0F75BC;color:#fff;padding:14px 28px;border-radius:8px;text-decoration:none}</style>
+</head><body>
+<img src="preview.jpg" alt="Yemi International Business">
+<p><a id="go" href="#">Open the order form</a></p>
+<p>If the form doesn’t open, copy the link and open it in a Chrome Incognito tab.</p>
+<p><a id="copy" href="#">Copy the link</a></p>
+<p id="copied" role="status"></p>
+<script>
+document.getElementById('copy').onclick = function (e) {
+  e.preventDefault();
+  var link = 'https://shinorsy.github.io/order/', msg = document.getElementById('copied');
+  function fail() { msg.textContent = 'Press and hold to copy: ' + link; }
+  if (!navigator.clipboard) return fail();
+  navigator.clipboard.writeText(link).then(function () { msg.textContent = 'Link copied'; }, fail);
+};
+var ORDER_LINK = 'https://script.google.com/macros/s/AKfycbzaGVIqZgZX9cBGjtYWS0dl1it5JO-AQwIVgufqzxMM7qty56K_0eYxgbD-HG86klk7-g/exec';
+if (ORDER_LINK.indexOf('https://') === 0) {
+  document.getElementById('go').href = ORDER_LINK;
+}
+</script></body></html>
